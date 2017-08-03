@@ -1,5 +1,3 @@
-Welcome to the FrostComponents wiki!
-
 Quite often there is a need in customising buttons.
 
 ## FRButton
