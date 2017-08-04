@@ -73,7 +73,7 @@ blueButton.style = FRButtonStyles.blue
 greenButton.style = FRButtonStyles. greenNoBackground
 ```
 
-You can find more examples in Example project.
+You can find more code in Example project.
 
 ----
 
@@ -88,3 +88,5 @@ button.touchDownAction = {button in print("touchDownAction")}
 button.touchUpAction = {button in print("touchUpAction")}
 button.touchExitAction = {button in print("touchExitAction")}
 ```
+
+![FRButton Example](https://github.com/sergii-frost/FrostComponents/blob/master/Assets/Example_FRButton.png)
